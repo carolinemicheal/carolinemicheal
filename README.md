@@ -1,7 +1,7 @@
 # Hi, I’m Caroline Micheal Manjari 👋
 
 I’m an **M.Sc. Data Science student at Vellore Institute of Technology (VIT Chennai)** with strong interests in **machine learning, deep learning, explainable AI, and applied research**.  
-My work focuses on building **theoretically grounded and practically useful models** across domains such as NLP, computer vision, graph learning, optimization, and statistical analysis.
+My work focuses on building **theoretically grounded and practically useful models** across domains such as NLP, computer vision, graph learning, optimization, and statistical analysis. 
 I am currently preparing applications for PhD programs with a focus on machine learning and data-driven research.
 
 
