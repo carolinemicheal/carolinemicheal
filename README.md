@@ -2,6 +2,8 @@
 
 I’m an **M.Sc. Data Science student at Vellore Institute of Technology (VIT Chennai)** with strong interests in **machine learning, deep learning, explainable AI, and applied research**.  
 My work focuses on building **theoretically grounded and practically useful models** across domains such as NLP, computer vision, graph learning, optimization, and statistical analysis.
+I am currently preparing applications for PhD programs with a focus on machine learning and data-driven research.
+
 
 ---
 
@@ -54,6 +56,5 @@ Each project repository includes problem formulation, methodology, tools, and re
 - **LinkedIn:** https://linkedin.com/in/carolinemanjari18  
 
 ---
-I am currently preparing applications for PhD programs with a focus on machine learning and data-driven research.
 
 ⭐ *I use GitHub to document research-oriented projects and practical implementations in machine learning and data science.*
