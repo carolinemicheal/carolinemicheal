@@ -54,5 +54,6 @@ Each project repository includes problem formulation, methodology, tools, and re
 - **LinkedIn:** https://linkedin.com/in/carolinemanjari18  
 
 ---
+I am currently preparing applications for PhD programs with a focus on machine learning and data-driven research.
 
 ⭐ *I use GitHub to document research-oriented projects and practical implementations in machine learning and data science.*
