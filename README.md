@@ -7,7 +7,7 @@
 
 ## 👩‍💻 About Me
 
-I am an **M.Sc. Data Science Postgraduate student** with interests in machine learning, deep learning, explainable AI, decision analytics and applied research.
+I am a **Data Science postgraduate** with interests in machine learning, deep learning, explainable AI, decision analytics and applied research.
 
 My work focuses on developing theoretically grounded and practically useful machine learning solutions across natural language processing, computer vision, graph learning, recommendation systems, optimization and statistical analysis.
 
@@ -32,6 +32,8 @@ Explore my interactive applications directly in your browser — no local instal
 | **EmotiSense** | Text-based emotion classification using SVM, TF-IDF and NLP analytics | [Launch](https://emotisense-nlp.streamlit.app/) | [GitHub](https://github.com/caroline-18/Emotion-Recognition-SVM) |
 
 *These applications demonstrate research implementations, machine learning inference, interactive analytics and cloud deployment.*
+
+**Note:** Applications hosted on free cloud services may require a short startup period after inactivity.
 
 ---
 
@@ -62,7 +64,7 @@ Explore my interactive applications directly in your browser — no local instal
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
-![PyG](https://img.shields.io/badge/PyTorch_Geometric-3C2179?style=flat-square)
+![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-3C2179?style=flat-square)
 
 ### Natural Language Processing & Computer Vision
 
@@ -83,13 +85,14 @@ Explore my interactive applications directly in your browser — no local instal
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ### Additional Tools & Techniques
 
@@ -118,7 +121,7 @@ SHAP · NetworkX · TF-IDF · Sentence Transformers · SMOTE · Feature Engineer
 
 My projects span the complete data science and machine learning lifecycle:
 
-**Problem Formulation → Data Collection → Exploratory Analysis → Feature Engineering → Model Development → Evaluation → Explainability → Application Development → Cloud Deployment**
+**Problem Formulation → Data Collection → Exploratory Data Analysis → Feature Engineering → Model Development → Evaluation → Explainability → Application Development → Cloud Deployment**
 
 I also work with automated data collection, scheduled GitHub Actions workflows, API integrations and interactive analytical dashboards.
 
@@ -126,14 +129,15 @@ I also work with automated data collection, scheduled GitHub Actions workflows, 
 
 ## 🎓 Academic Background
 
-**Master of Science of Data Science**  
-Vellore Institute of Technology, Chennai  
+### Master of Science in Data Science
 
-**Bachelor of Science of Computer Science**
+**Vellore Institute of Technology (VIT), Chennai**
 
-Savitribai Phule Pune University, Pune
+Department of Mathematics, School of Advanced Sciences
 
+### Bachelor of Science in Computer Science
 
+**Savitribai Phule Pune University (SPPU), Pune**
 
 ---
 
@@ -141,9 +145,11 @@ Savitribai Phule Pune University, Pune
 
 I am interested in opportunities involving data science, decision analytics, machine learning, artificial intelligence and research-driven development.
 
-- **LinkedIn:** [Caroline Micheal Manjari](https://linkedin.com/in/carolinemanjari18)
-- **GitHub:** [caroline-18](https://github.com/caroline-18)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Caroline_Micheal_Manjari-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/carolinemanjari18)
+[![GitHub](https://img.shields.io/badge/GitHub-caroline--18-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/caroline-18)
 
 ---
 
-*Bridging machine learning research, data-driven decision-making and practical application development.*
+<p align="center">
+  <i>Bridging machine learning research, data-driven decision-making and practical application development.</i>
+</p>
