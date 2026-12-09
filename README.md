@@ -133,20 +133,11 @@ School of Advanced Sciences
 
 ---
 
-## 📊 GitHub Activity
+## 💻 Most Used Languages
 
 <p align="center">
-  <img src="./profile/stats.svg" width="48%" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" width="40%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=caroline-18&layout=donut&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=caroline-18&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak" />
-</p>
-
-## 📈 Contribution Activity
-
-[View My GitHub Contributions](https://github.com/caroline-18#contribution-activity)
 
 ## 🤝 Let's Connect
 
