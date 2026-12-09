@@ -30,6 +30,7 @@ Explore my interactive applications directly in your browser — no local instal
 | **Dupe Lab** | Skincare ingredient analysis and product similarity recommendations | [Launch](https://dupe-lab-d4h1.onrender.com/) | [GitHub](https://github.com/caroline-18/Dupe-Lab) |
 | **Kinetic Command** | Real-time computer vision and gamified hand movement tracking using MediaPipe | [Launch](https://caroline-18.github.io/Gesture-Based-Hand-Rehabilitation/) | [GitHub](https://github.com/caroline-18/Gesture-Based-Hand-Rehabilitation) |
 | **EmotiSense** | Text-based emotion classification using SVM, TF-IDF and NLP analytics | [Launch](https://emotisense-nlp.streamlit.app/) | [GitHub](https://github.com/caroline-18/Emotion-Recognition-SVM) |
+| **LifePulse** | Blood donation behaviour prediction, comparative machine learning, RFMTC analytics and interpretable modelling | [Launch](https://lifepulse-analytics.streamlit.app/) | [GitHub](https://github.com/caroline-18/Blood-Donation-Prediction) |
 
 *These applications demonstrate research implementations, machine learning inference, interactive analytics and cloud deployment.*
 
