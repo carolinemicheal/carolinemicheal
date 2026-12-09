@@ -126,10 +126,11 @@ I also work with automated data collection, scheduled GitHub Actions workflows, 
 
 ## 🎓 Academic Background
 
-**M.Sc. Data Science**  
+**Master of Science of Data Science**  
 Vellore Institute of Technology, Chennai  
-Department of Mathematics  
-School of Advanced Sciences
+
+**Bachelor of Science of Computer Science**
+Savitribai Phule Pune University, Pune
 
 
 
