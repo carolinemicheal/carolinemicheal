@@ -130,6 +130,7 @@ I also work with automated data collection, scheduled GitHub Actions workflows, 
 Vellore Institute of Technology, Chennai  
 
 **Bachelor of Science of Computer Science**
+
 Savitribai Phule Pune University, Pune
 
 
