@@ -7,7 +7,7 @@
 
 ## 👩‍💻 About Me
 
-I am an **M.Sc. Data Science student at Vellore Institute of Technology (VIT Chennai)** with interests in machine learning, deep learning, explainable AI, decision analytics and applied research.
+I am an **M.Sc. Data Science Postgraduate student** with interests in machine learning, deep learning, explainable AI, decision analytics and applied research.
 
 My work focuses on developing theoretically grounded and practically useful machine learning solutions across natural language processing, computer vision, graph learning, recommendation systems, optimization and statistical analysis.
 
