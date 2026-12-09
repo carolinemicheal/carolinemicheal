@@ -131,13 +131,9 @@ Vellore Institute of Technology, Chennai
 Department of Mathematics  
 School of Advanced Sciences
 
+
+
 ---
-
-## 💻 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=caroline-18&layout=donut&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
 
 ## 🤝 Let's Connect
 
