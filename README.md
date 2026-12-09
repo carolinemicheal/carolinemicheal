@@ -133,20 +133,9 @@ I also work with automated data collection, scheduled GitHub Actions workflows, 
 
 **Vellore Institute of Technology (VIT), Chennai**
 
-Department of Mathematics, School of Advanced Sciences
-
 ### Bachelor of Science in Computer Science
 
 **Savitribai Phule Pune University (SPPU), Pune**
-
----
-
-## 🤝 Let's Connect
-
-I am interested in opportunities involving data science, decision analytics, machine learning, artificial intelligence and research-driven development.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Caroline_Micheal_Manjari-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/carolinemanjari18)
-[![GitHub](https://img.shields.io/badge/GitHub-caroline--18-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/caroline-18)
 
 ---
 
