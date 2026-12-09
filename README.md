@@ -136,18 +136,17 @@ School of Advanced Sciences
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=caroline-18&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=caroline-18&layout=compact&theme=tokyonight&hide_border=true" width="38%" alt="Top Languages" />
+  <img src="./profile/stats.svg" width="48%" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" width="40%" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=caroline-18&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=caroline-18&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak" />
 </p>
 
 ## 📈 Contribution Activity
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=caroline-18&theme=tokyo-night&hide_border=true)](https://github.com/caroline-18)
----
+[View My GitHub Contributions](https://github.com/caroline-18#contribution-activity)
 
 ## 🤝 Let's Connect
 
